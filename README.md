@@ -101,8 +101,18 @@ Micro Frontends · Module Federation · Design Systems · Arquitetura de Compone
 <br/>
 <div>
 <strong>:: IA no Desenvolvimento: </strong><br/>
-<img align="center" title="Claude Code" alt="claude" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/claude/claude-original.svg" />
-Claude Code · Cursor · Codex · ChatGPT · desenvolvimento agêntico
+<img src="https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude Code" />
+<img src="https://img.shields.io/badge/Claude-191919?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude" />
+<img src="https://img.shields.io/badge/Cursor-000000?style=for-the-badge&logo=cursor&logoColor=white" alt="Cursor" />
+<img src="https://img.shields.io/badge/Codex-412991?style=for-the-badge" alt="Codex" />
+<img src="https://img.shields.io/badge/ChatGPT-10A37F?style=for-the-badge" alt="ChatGPT" />
+<img src="https://img.shields.io/badge/GitHub_Copilot-000000?style=for-the-badge&logo=githubcopilot&logoColor=white" alt="GitHub Copilot" />
+<img src="https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini" />
+<img src="https://img.shields.io/badge/MCP-000000?style=for-the-badge&logo=modelcontextprotocol&logoColor=white" alt="Model Context Protocol" />
+<br/>
+<sub>
+Desenvolvimento agêntico (orquestração de agentes e subagentes) · MCP (Model Context Protocol) · Engenharia de prompt e de contexto · Skills, hooks e regras de projeto (CLAUDE.md) · Code review e geração de testes com IA · Integração com LLMs via API
+</sub>
 </div>
 <br/>
 
