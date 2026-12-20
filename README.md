@@ -124,7 +124,7 @@ Claude Code · Cursor · Codex · ChatGPT · desenvolvimento agêntico
 ### Experiência de trabalho
 
 Na visão geral abaixo você encontrará minha experiência de trabalho mais recente:
-[<img align="left" height="94px" width="94px" alt="Editora Globo" src="./globo_logo.jpeg"/>](https://editoraglobo.globo.com/)
+[<img align="left" height="94px" width="94px" alt="Editora Globo" src="./editoraglobo_logo.jpeg"/>](https://editoraglobo.globo.com/)
 
 **Analista de Desenvolvimento Sênior (Frontend)** \
 [**Editora Globo**](https://editoraglobo.globo.com/) • Full-time • Jun/2026 - Atual \
