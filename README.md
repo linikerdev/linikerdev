@@ -128,6 +128,11 @@ Desenvolvimento agêntico (orquestração de agentes e subagentes) · MCP (Model
 | PHP                   | `████████░░` 80% |
 | Python                | `██████░░░░` 60% |
 | AWS                   | `██████░░░░` 60% |
+| Claude Code           | `█████████░` 90% |
+| Cursor / Codex        | `████████░░` 80% |
+| Desenvolvimento agêntico | `████████░░` 80% |
+| Engenharia de prompt  | `████████░░` 80% |
+| MCP                   | `███████░░░` 70% |
 
 
 
